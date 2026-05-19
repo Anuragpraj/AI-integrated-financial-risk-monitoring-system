@@ -1,0 +1,23 @@
+# C++ build
+cpp/build/
+*.o *.a *.exe
+
+# Python
+__pycache__/
+*.pyc
+ai/models/anomaly_model.pt
+ai/models/scaler.pkl
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+
+# Database (generated at runtime)
+data/risk_monitor.db
+
+# Environment — NEVER commit your API key
+.env
+
+# OS
+.DS_Store
+Thumbs.db
